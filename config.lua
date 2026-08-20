@@ -8,7 +8,7 @@ Config.CrouchKeypressTimer = 1000 -- If CrouchOverrideStealthMode is false and k
 
 Config.CrawlEnabled = true -- If the crawl feature should be enabled
 Config.CrawlKeybindEnabled = true -- If the crawling should have a keybind
-Config.CrawlKeybind = 'RCONTROL' -- The default keybind for crawling
+Config.CrawlKeybind = 'CAPITAL' -- The default keybind for crawling
 
 -- Localization
 Config.Localization = {
